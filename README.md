@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left"># Hi, I'm Dhanush BN👋<br><br>I like turning ideas into working software and figuring out how things actually work, from clean code down to the hardware 🤖<br><br> ~ What I bring: <br>- 💡 Strong fundamentals and a curious mindset<br>- 🛠️ Hands-on project experience with a focus on clean, readable code<br>- 📈 Fast learner who takes ownership and sees problems through</h2>
+<h3 data-importer="text" align="left"># Hi, I'm Dhanush BN👋<br><br>I like turning ideas into working software and figuring out how things actually work, from clean code down to the hardware 🤖<br><br> ~ What I bring: <br>- 💡 Strong fundamentals and a curious mindset<br>- 🛠️ Hands-on project experience with a focus on clean, readable code<br>- 📈 Fast learner who takes ownership and sees problems through</h3>
 
 ###
 
@@ -44,4 +44,5 @@
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/dhashuu/dhashuu/snake-output/snake.svg" alt="Snake animation" />
 
+###
 ###
